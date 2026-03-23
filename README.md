@@ -1,8 +1,4 @@
-- 👋 Hi, I’m Yvonne
-- 👀 I’m interested in Game Development and Music Production
-- 🌱 I’m currently learning C#
-
-**I am currently focusing on my space game project: https://github.com/Megallix/Hardcore-Space-Exploration-Game**
+that's the yo whaddup
 
 <!---
 Megallix/Megallix is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
